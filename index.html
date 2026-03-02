@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Choose Language</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(145deg, #e3f2fd, #f8f9fa);
+            font-family: Arial;
+        }
+
+        .language-box {
+            background: white;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+        }
+
+        .lang-btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .ar {
+            background: #1e3c5c;
+            color: white;
+        }
+
+        .en {
+            background: #2e7d32;
+            color: white;
+        }
+
+        .lang-btn:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+<div class="language-box">
+    <h1>Select Language</h1>
+    <h1 style="font-size: 24px; color: #555;">اختر اللغة</h1>
+    <a href="ar.html" class="lang-btn ar">العربية</a>
+    <a href="english.html" class="lang-btn en">English</a>
+</div>
+
+</body>
+</html>
